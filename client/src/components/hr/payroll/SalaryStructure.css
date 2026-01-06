@@ -1,0 +1,52 @@
+.salary-structure {
+  padding: 20px;
+}
+
+.salary-structure h2 {
+  margin: 0 0 30px 0;
+  color: #333;
+}
+
+.structure-content {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.structure-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.structure-item:last-child {
+  border-bottom: none;
+}
+
+.structure-item.highlight {
+  background: #e8f5e9;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #2ecc71;
+  margin-top: 10px;
+}
+
+.structure-item label {
+  font-weight: 500;
+  color: #666;
+  font-size: 16px;
+}
+
+.structure-item span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.structure-item.highlight span {
+  color: #2ecc71;
+  font-size: 24px;
+}

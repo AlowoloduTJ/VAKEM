@@ -1,0 +1,23 @@
+.print-button {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s;
+}
+
+.print-button:hover {
+  background: #2980b9;
+}
+
+@media print {
+  .print-button {
+    display: none;
+  }
+}

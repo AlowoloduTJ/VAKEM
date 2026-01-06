@@ -1,0 +1,14 @@
+.attendance-dashboard {
+  padding: 20px;
+}
+
+.attendance-dashboard h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}

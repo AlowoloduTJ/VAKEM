@@ -1,0 +1,42 @@
+.supplier-list {
+  padding: 20px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.list-filters {
+  margin-bottom: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-small.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-small.btn-danger {
+  background: #e74c3c;
+  color: white;
+}

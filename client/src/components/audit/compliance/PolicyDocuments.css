@@ -1,0 +1,18 @@
+.policy-documents {
+  padding: 20px;
+}
+
+.policy-documents h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #3498db;
+  color: white;
+}

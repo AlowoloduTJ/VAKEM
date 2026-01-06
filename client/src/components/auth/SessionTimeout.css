@@ -1,0 +1,25 @@
+.session-timeout {
+  text-align: center;
+}
+
+.session-timeout p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.session-timeout strong {
+  color: #e74c3c;
+  font-size: 18px;
+}
+
+.warning-text {
+  color: #f39c12;
+  font-weight: 500;
+}
+
+.timeout-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}

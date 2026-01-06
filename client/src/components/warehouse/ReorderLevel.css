@@ -1,0 +1,63 @@
+.reorder-level {
+  padding: 20px;
+}
+
+.reorder-level h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.reorder-table-container {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reorder-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reorder-table th,
+.reorder-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.reorder-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}
+
+.reorder-form {
+  padding: 10px 0;
+}
+
+.reorder-form .form-group {
+  margin-bottom: 20px;
+}
+
+.reorder-form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.reorder-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.reorder-form small {
+  display: block;
+  margin-top: 5px;
+  color: #999;
+  font-size: 12px;
+}

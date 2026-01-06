@@ -1,0 +1,18 @@
+.finished-goods {
+  padding: 20px;
+}
+
+.list-header {
+  margin-bottom: 20px;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.list-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}

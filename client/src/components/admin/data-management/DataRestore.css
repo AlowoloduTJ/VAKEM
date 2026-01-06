@@ -1,0 +1,31 @@
+.data-restore {
+  padding: 20px;
+}
+
+.data-restore h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.restore-warning {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.restore-warning p {
+  margin: 0;
+  color: #856404;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #3498db;
+  color: white;
+}

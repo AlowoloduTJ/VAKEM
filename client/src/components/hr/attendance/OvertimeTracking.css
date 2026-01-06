@@ -1,0 +1,20 @@
+.overtime-tracking {
+  padding: 20px;
+}
+
+.tracking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tracking-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.date-filters {
+  display: flex;
+  gap: 15px;
+}

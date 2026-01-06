@@ -1,0 +1,109 @@
+.compliance-calendar {
+  padding: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.month-selector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.month-selector button {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+  cursor: pointer;
+}
+
+.month-selector span {
+  font-size: 18px;
+  font-weight: 500;
+  min-width: 200px;
+  text-align: center;
+}
+
+.calendar-content {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.no-events {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.event-item {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.event-date {
+  font-weight: 600;
+  color: #666;
+  min-width: 120px;
+}
+
+.event-details {
+  flex: 1;
+}
+
+.event-details h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.event-details p {
+  margin: 0 0 10px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.event-type {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.type-audit {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.type-review {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.type-deadline {
+  background: #f8d7da;
+  color: #721c24;
+}

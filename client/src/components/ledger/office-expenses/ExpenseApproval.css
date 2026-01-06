@@ -1,0 +1,31 @@
+.expense-approval {
+  padding: 20px;
+}
+
+.expense-approval h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-small.btn-success {
+  background: #2ecc71;
+  color: white;
+}
+
+.btn-small.btn-danger {
+  background: #e74c3c;
+  color: white;
+}

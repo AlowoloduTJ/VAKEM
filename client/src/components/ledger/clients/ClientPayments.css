@@ -1,0 +1,26 @@
+.client-payments {
+  padding: 20px;
+}
+
+.payments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.payments-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.date-filters {
+  display: flex;
+  gap: 15px;
+}

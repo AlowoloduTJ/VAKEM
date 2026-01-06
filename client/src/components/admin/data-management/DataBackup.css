@@ -1,0 +1,25 @@
+.data-backup {
+  padding: 20px;
+}
+
+.backup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.backup-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #3498db;
+  color: white;
+}

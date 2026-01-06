@@ -1,0 +1,21 @@
+.material-requisition-list {
+  padding: 20px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.list-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}

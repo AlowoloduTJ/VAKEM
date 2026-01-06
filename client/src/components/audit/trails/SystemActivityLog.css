@@ -1,0 +1,49 @@
+.system-activity-log {
+  padding: 20px;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.log-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.date-filters {
+  display: flex;
+  gap: 15px;
+}
+
+.severity-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.severity-info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.severity-warning {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.severity-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.severity-critical {
+  background: #721c24;
+  color: white;
+}
