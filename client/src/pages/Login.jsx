@@ -28,7 +28,8 @@ const Login = () => {
       <div className="login-card">
         <div className="login-header">
           <h1>VAKEM LOGISTICS</h1>
-          <p>Enterprise Management System</p>
+          <p className="tagline">Streamlining Your Enterprise Operations</p>
+          <p className="subtitle">Enterprise Management System</p>
         </div>
         <LoginForm onSubmit={handleLogin} loading={loading} />
       </div>

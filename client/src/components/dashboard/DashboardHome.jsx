@@ -16,7 +16,10 @@ const DashboardHome = () => {
 
   return (
     <div className="dashboard-home">
-      <h1>Dashboard</h1>
+      <div className="dashboard-header">
+        <h1>Welcome to VAKEM Logistics</h1>
+        <p className="dashboard-subtitle">Your comprehensive enterprise management dashboard</p>
+      </div>
       <div className="stats-grid">
         {stats.map((stat, index) => (
           <StatsCard key={index} {...stat} />
